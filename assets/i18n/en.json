@@ -1,0 +1,42 @@
+{
+    "HEADER": {
+        "TITLE": "Portfolio",
+        "HOME": "Home",
+        "PROJECTS": "Projects"
+    },
+    "LOADING": "Loading Experience",
+    "HERO": {
+        "DOWNLOAD_CV": "Download CV"
+    },
+    "SKILLS": {
+        "TITLE": "My Skills"
+    },
+    "PROJECTS": {
+        "FEATURED": "Featured Projects",
+        "VIEW": "View Project",
+        "DETAILS": "View Details",
+        "VIEW_ALL": "View All Projects",
+        "TITLE": "My Projects",
+        "NO_PROJECTS": "No projects found."
+    },
+    "EDUCATION": {
+        "TITLE": "Education"
+    },
+    "CONTACT": {
+        "TITLE": "Get In Touch",
+        "NAME": "Your Name",
+        "EMAIL": "Your Email",
+        "PHONE": "Phone Number",
+        "COMPANY": "Company",
+        "SUBJECT": "Subject",
+        "MESSAGE": "Message",
+        "SERVICES_INTERESTED": "Services Interested In:",
+        "NEWSLETTER": "Subscribe to Newsletter",
+        "SEND": "Send Message",
+        "SENDING": "Sending...",
+        "SUCCESS": "Message sent successfully!"
+    },
+    "FOOTER": {
+        "COPYRIGHT": "Copyright 2026"
+    }
+}
